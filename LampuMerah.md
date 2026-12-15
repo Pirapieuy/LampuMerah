@@ -1,5 +1,7 @@
 # Mode Simulasi Lampu Lalu Lintas
 
+**Akses web:** [https://pirapieuy.github.io/LampuMerah/](https://pirapieuy.github.io/LampuMerah/)
+
 Halaman simulasi menyediakan dua mode tampilan. Keduanya menggunakan pengaturan lampu yang sama; pilihan mode hanya memengaruhi tampilan kendaraan di browser.
 
 ## Mode 1 — Dengan mobil
